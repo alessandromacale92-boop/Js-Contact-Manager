@@ -70,3 +70,11 @@ Il progetto rappresenta un primo esercizio pratico di applicazione e di concetti
 * **Refactoring e ottimizzazione del codice:** migliorare l'organizzazione del codice, riducendo le ripetizioni di codice e la quantità di codice attraverso soluzioni più semplici, leggibili ed efficienti.
 * **Persistenza dei dati tramite LocalStorage:** implementare il salvataggio permanente dei contatti nel browser attraverso localStorage, consentendo di conservare l'elenco anche dopo la chiusura o il riavvio del browser.
 * **Sviluppo di un'interfaccia grafica tramite DOM:** realizzare un'interfaccia utente direttamente dalla pagina web, utilizzando la manipolazione del DOM (Document Object Model) per visualizzare e gestire dinamicamente i contatti, sostituendo l'interazione basata principalmente su console.log() e prompt().
+
+* ## Stato del progetto
+* **Versione 1.0 - Prima versione funzionante**
+Il progetto è in fase di sviluppo e verrà aggiornato progressivamente con nuove funzionalità e miglioramenti.
+
+## Autore
+Progetto realizzato da Alessandro Macale.
+
